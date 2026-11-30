@@ -34,7 +34,7 @@ export const work: WorkItem[] = [
 		role: 'Website, product design, marketing',
 		link: { label: 'awaio.com', href: 'https://awaio.com' },
 		tiles: tiles('awaio', [
-			'Awaio mobile app on two phones: today view and an office map',
+			'Awaio app icon next to the mobile app on two phones: today view and an office map',
 			'awaio.com hero in a browser window',
 			'A meeting booked in Outlook showing up in the Awaio app',
 			'Room booking card above a meeting room',
