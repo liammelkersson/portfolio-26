@@ -63,7 +63,7 @@
 				width="1280"
 				height="1402"
 				loading={i === 0 ? 'eager' : 'lazy'}
-				class="block h-auto w-full rounded-[28px] bg-[#f5f5f5] dark:hidden"
+				class="block h-auto w-full rounded-[28px] bg-[#f8f8f8] dark:hidden"
 			/>
 			<img
 				src={tile.srcDark}

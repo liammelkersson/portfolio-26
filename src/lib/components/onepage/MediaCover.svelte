@@ -16,7 +16,7 @@
 </script>
 
 <div
-	class="relative flex aspect-[420/460] items-center justify-center rounded-[20px] bg-[#f5f5f5] dark:bg-neutral-800"
+	class="relative flex aspect-[420/460] items-center justify-center rounded-[20px] bg-[#f8f8f8] dark:bg-neutral-800"
 >
 	{#if src}
 		<img

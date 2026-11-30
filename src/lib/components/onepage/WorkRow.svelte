@@ -10,7 +10,7 @@
 		{#each work as item (item.slug)}
 			<li class="w-[78vw] max-w-[420px] shrink-0 snap-start sm:w-[420px]">
 				<a href="/work/{item.slug}" class="group block">
-					<div class="aspect-[420/460] overflow-hidden rounded-[28px] bg-[#f5f5f5] dark:bg-neutral-800">
+					<div class="aspect-[420/460] overflow-hidden rounded-[28px] bg-[#f8f8f8] dark:bg-neutral-800">
 						<img
 							src={item.tiles[0].src}
 							alt={item.tiles[0].alt}
