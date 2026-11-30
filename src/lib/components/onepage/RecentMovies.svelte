@@ -19,16 +19,16 @@
 	{/snippet}
 	<MediaCarousel label="Recent movies">
 		{#each recentMovies as movie (movie.imdbId)}
-			<li class="text-sm">
+			<li>
 				<a
 					href="https://www.imdb.com/title/{movie.imdbId}/"
 					target="_blank"
 					rel="noopener noreferrer"
-					class="block transition-opacity hover:opacity-80"
+					class="group block"
 				>
 					<MediaCover src={movie.posterUrl} alt="{movie.title} poster" fallbackTitle={movie.title} />
-					<p class="mt-2 leading-snug">{movie.title} ({movie.year})</p>
-					<p class="leading-snug opacity-50">★ {movie.rating}</p>
+					<p class="mt-3 leading-snug">{movie.title}</p>
+					<p class="text-neutral-500 dark:text-neutral-400">{movie.year} · ★ {movie.rating}</p>
 				</a>
 			</li>
 		{/each}
