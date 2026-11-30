@@ -14,6 +14,8 @@ export interface WorkItem {
 	/** Longer text on the project page, one string per paragraph. */
 	body: string[];
 	role: string;
+	/** App icon, shown above the title on the project page. */
+	icon: string;
 	link?: { label: string; href: string };
 	/** First tile is the cover on the home page. */
 	tiles: WorkTile[];
@@ -28,6 +30,7 @@ const tiles = (slug: string, alts: string[]): WorkTile[] =>
 export const work: WorkItem[] = [
 	{
 		slug: 'awaio',
+		icon: '/work/awaio/icon.webp',
 		title: 'Awaio',
 		meta: 'UX/UI Design, Marketing, Branding, Web',
 		summary: 'Workplace app for booking rooms, desks, lockers and parking.',
@@ -47,6 +50,7 @@ export const work: WorkItem[] = [
 	},
 	{
 		slug: 'tally',
+		icon: '/work/tally/icon.webp',
 		title: 'Tally',
 		meta: 'Web app, 2026',
 		summary: 'Fast, local issue tracker for my own work and life.',
@@ -64,6 +68,7 @@ export const work: WorkItem[] = [
 	},
 	{
 		slug: 'postmark',
+		icon: '/work/postmark/icon.webp',
 		title: 'Postmark',
 		meta: 'macOS app, 2026',
 		summary: 'Native Mac mail app with one private inbox for all accounts.',
@@ -84,6 +89,7 @@ export const work: WorkItem[] = [
 	},
 	{
 		slug: 'boulder-tracker',
+		icon: '/work/boulder-tracker/icon.webp',
 		title: 'Boulder Tracker',
 		meta: 'iOS & watchOS, 2026',
 		summary: 'Climbing log for iPhone and Apple Watch.',
@@ -103,6 +109,7 @@ export const work: WorkItem[] = [
 	},
 	{
 		slug: 'stammy',
+		icon: '/work/stammy/icon.webp',
 		title: 'Stammy',
 		meta: 'Website, 2024',
 		summary: 'Loyalty app for local businesses, website and brand.',

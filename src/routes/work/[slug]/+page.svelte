@@ -23,6 +23,13 @@
 <main class="pt-44 pb-16">
 	<div class="mx-auto w-full max-w-[25.5rem] px-6">
 		<header>
+			<img
+				src={item.icon}
+				alt=""
+				width="64"
+				height="64"
+				class="mb-6 h-16 w-16 rounded-[15px] shadow-[0_8px_20px_-8px_rgba(0,0,0,0.25)]"
+			/>
 			<h1>{item.title}</h1>
 			<p class="text-neutral-500 dark:text-neutral-400">{item.meta}</p>
 		</header>
