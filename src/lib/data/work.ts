@@ -46,20 +46,20 @@ export const work: WorkItem[] = [
 		])
 	},
 	{
-		slug: 'stammy',
-		title: 'Stammy',
-		meta: '2024',
-		summary: 'Loyalty app for local businesses, website and brand.',
+		slug: 'tally',
+		title: 'Tally',
+		meta: 'Web app, 2026',
+		summary: 'Fast, local issue tracker for my own work and life.',
 		body: [
-			'Stammy is a loyalty app: regulars collect points at the places they already go to, and businesses get a simple way to reward them.',
-			'I designed and built the website and the visual identity around the app.'
+			'Tally is the issue tracker I use every day. It runs locally, keeps work and personal stuff apart, and is quick to use from the keyboard and on a phone.',
+			'I designed and built it to replace Linear for my own work. The screenshots use demo data.'
 		],
-		role: 'Website, brand',
-		link: { label: 'stammy.se', href: 'https://stammy.se' },
-		tiles: tiles('stammy', [
-			'stammy.se on a laptop',
-			'stammy.se hero in a browser window',
-			'Stammy app icon next to the app on a phone'
+		role: 'Design and development',
+		tiles: tiles('tally', [
+			'Tally issue list in a browser window with the app icon',
+			'Tally issue list in dark mode',
+			'A Tally issue with its description, comments and properties',
+			'Tally on two phones: issue list and an issue in dark mode'
 		])
 	},
 	{
@@ -83,23 +83,6 @@ export const work: WorkItem[] = [
 		])
 	},
 	{
-		slug: 'tally',
-		title: 'Tally',
-		meta: 'Web app, 2026',
-		summary: 'Fast, local issue tracker for my own work and life.',
-		body: [
-			'Tally is the issue tracker I use every day. It runs locally, keeps work and personal stuff apart, and is quick to use from the keyboard and on a phone.',
-			'I designed and built it to replace Linear for my own work. The screenshots use demo data.'
-		],
-		role: 'Design and development',
-		tiles: tiles('tally', [
-			'Tally issue list in a browser window with the app icon',
-			'Tally issue list in dark mode',
-			'A Tally issue with its description, comments and properties',
-			'Tally on two phones: issue list and an issue in dark mode'
-		])
-	},
-	{
 		slug: 'boulder-tracker',
 		title: 'Boulder Tracker',
 		meta: 'iOS & watchOS, 2026',
@@ -116,6 +99,23 @@ export const work: WorkItem[] = [
 			'Boulder Tracker Live Activity: session timer with send, flash and attempt buttons',
 			'Boulder Tracker app icon: a climbing shoe on a green tile',
 			'Boulder Tracker session timer in the Dynamic Island'
+		])
+	},
+	{
+		slug: 'stammy',
+		title: 'Stammy',
+		meta: '2024',
+		summary: 'Loyalty app for local businesses, website and brand.',
+		body: [
+			'Stammy is a loyalty app: regulars collect points at the places they already go to, and businesses get a simple way to reward them.',
+			'I designed and built the website and the visual identity around the app.'
+		],
+		role: 'Website, brand',
+		link: { label: 'stammy.se', href: 'https://stammy.se' },
+		tiles: tiles('stammy', [
+			'stammy.se on a laptop',
+			'stammy.se hero in a browser window',
+			'Stammy app icon next to the app on a phone'
 		])
 	}
 ];

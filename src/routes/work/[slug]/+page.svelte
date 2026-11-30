@@ -1,19 +1,10 @@
 <script lang="ts">
 	import PillNav from '$lib/components/onepage/PillNav.svelte';
-	import AboutDialog from '$lib/components/onepage/AboutDialog.svelte';
 
 	let { data } = $props();
 	let item = $derived(data.item);
 	let next = $derived(data.next);
 	let url = $derived(`https://liammelkersson.xyz/work/${item.slug}`);
-
-	let aboutDialog: AboutDialog;
-	let aboutOpen = $state(false);
-
-	function openAbout() {
-		aboutOpen = true;
-		aboutDialog.open();
-	}
 </script>
 
 <svelte:head>
@@ -28,7 +19,7 @@
 	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
-<PillNav {aboutOpen} onAbout={openAbout} />
+<PillNav />
 
 <main class="pt-44 pb-16">
 	<div class="mx-auto w-full max-w-[25.5rem] px-6">
@@ -100,5 +91,3 @@
 		</a>
 	</div>
 </main>
-
-<AboutDialog bind:this={aboutDialog} onclose={() => (aboutOpen = false)} />

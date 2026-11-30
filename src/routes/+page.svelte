@@ -1,7 +1,6 @@
 <script lang="ts">
 	import Footer from '$lib/components/Footer.svelte';
 	import PillNav from '$lib/components/onepage/PillNav.svelte';
-	import AboutDialog from '$lib/components/onepage/AboutDialog.svelte';
 	import RecentBooks from '$lib/components/onepage/RecentBooks.svelte';
 	import RecentMovies from '$lib/components/onepage/RecentMovies.svelte';
 	import AlbumsOfTheYear from '$lib/components/onepage/AlbumsOfTheYear.svelte';
@@ -10,14 +9,6 @@
 	import ContactBlock from '$lib/components/onepage/ContactBlock.svelte';
 
 	let pillNav: PillNav;
-	let aboutDialog: AboutDialog;
-	let aboutOpen = $state(false);
-
-	function openAbout() {
-		aboutOpen = true;
-		aboutDialog.open();
-	}
-
 	const personSchema = {
 		'@context': 'https://schema.org',
 		'@type': 'Person',
@@ -64,7 +55,7 @@
 	{@html `<script type="application/ld+json">${JSON.stringify(personSchema)}</script>`}
 </svelte:head>
 
-<PillNav bind:this={pillNav} {aboutOpen} onAbout={openAbout} />
+<PillNav bind:this={pillNav} />
 
 <main class="pt-44 pb-8">
 	<div class="mx-auto w-full max-w-[25.5rem] px-6">
@@ -93,4 +84,3 @@
 <div class="mx-auto w-full max-w-[40rem]">
 	<Footer onOpenImpact={() => pillNav.openImpact()} />
 </div>
-<AboutDialog bind:this={aboutDialog} onclose={() => (aboutOpen = false)} />
