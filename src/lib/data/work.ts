@@ -106,6 +106,9 @@ export const work: WorkItem[] = [
 		],
 		role: 'Design and development',
 		tiles: tiles('boulder-tracker', [
+			'Boulder Tracker live session on iPhone next to the Apple Watch app with timer and heart rate',
+			'Boulder Tracker on two phones: home with time on the wall and grade pyramid, and the activity calendar',
+			'Boulder Tracker on three Apple Watches: live session, grade picker and session summary',
 			'Boulder Tracker Live Activity: session timer with send, flash and attempt buttons',
 			'Boulder Tracker app icon: a climbing shoe on a green tile',
 			'Boulder Tracker session timer in the Dynamic Island'
