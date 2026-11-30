@@ -3,7 +3,6 @@
 
 	let { data } = $props();
 	let item = $derived(data.item);
-	let next = $derived(data.next);
 	let url = $derived(`https://liammelkersson.xyz/work/${item.slug}`);
 </script>
 
@@ -23,13 +22,7 @@
 
 <main class="pt-44 pb-16">
 	<div class="mx-auto w-full max-w-[25.5rem] px-6">
-		<a
-			href="/"
-			class="text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
-			>← Work</a
-		>
-
-		<header class="mt-10">
+		<header>
 			<h1>{item.title}</h1>
 			<p class="text-neutral-500 dark:text-neutral-400">{item.meta}</p>
 		</header>
@@ -81,13 +74,5 @@
 				class="hidden h-auto w-full rounded-[28px] bg-neutral-800 dark:block"
 			/>
 		{/each}
-	</div>
-
-	<div class="mx-auto mt-24 w-full max-w-[25.5rem] px-6">
-		<p class="text-neutral-500 dark:text-neutral-400">Next project</p>
-		<a href="/work/{next.slug}" class="group inline-block">
-			{next.title}
-			<span class="inline-block transition-transform group-hover:translate-x-0.5">→</span>
-		</a>
 	</div>
 </main>

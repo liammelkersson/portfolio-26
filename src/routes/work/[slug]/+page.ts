@@ -5,10 +5,7 @@ import type { EntryGenerator, PageLoad } from './$types';
 export const entries: EntryGenerator = () => work.map(({ slug }) => ({ slug }));
 
 export const load: PageLoad = ({ params }) => {
-	const index = work.findIndex((item) => item.slug === params.slug);
-	if (index === -1) error(404, 'Project not found');
-	return {
-		item: work[index],
-		next: work[(index + 1) % work.length]
-	};
+	const item = work.find((entry) => entry.slug === params.slug);
+	if (!item) error(404, 'Project not found');
+	return { item };
 };
