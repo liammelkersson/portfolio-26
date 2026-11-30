@@ -91,10 +91,15 @@ export const work: WorkItem[] = [
 		tiles: tiles('postmark', [
 			'Postmark unified inbox window',
 			'Postmark message list with category tags and attachments',
+			'Postmark subscriptions view: unsubscribe from senders you never open',
 			'Postmark in the macOS Dock next to Finder, Safari and Messages',
+			'Postmark Spam Shield flagging phishing and spoofed senders',
 			'Postmark sidebar with all accounts, compose and mailboxes',
+			'Postmark assistant panel next to an open message',
 			'Postmark app icon: a red stamp',
+			'Postmark settings: a passport with all connected accounts',
 			'Postmark tracker blocking: 132 trackers blocked this week',
+			'Postmark reply composer with quoted message',
 			'Postmark onboarding: all your mail, one private inbox'
 		])
 	},
