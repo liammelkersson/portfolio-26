@@ -9,7 +9,8 @@
 	import OnePageLinks from '$lib/components/onepage/OnePageLinks.svelte';
 	import ImpactDialog from '$lib/components/onepage/ImpactDialog.svelte';
 	import DesignerWord from '$lib/components/onepage/DesignerWord.svelte';
-	import TattooBackground from '$lib/components/onepage/TattooBackground.svelte';
+	import WorkRow from '$lib/components/onepage/WorkRow.svelte';
+	import ContactBlock from '$lib/components/onepage/ContactBlock.svelte';
 	import WestHamResult from '$lib/components/onepage/WestHamResult.svelte';
 	import HobbyWord from '$lib/components/onepage/HobbyWord.svelte';
 
@@ -60,19 +61,18 @@
 	{@html `<script type="application/ld+json">${JSON.stringify(personSchema)}</script>`}
 </svelte:head>
 
-<TattooBackground />
-
-<main class="mx-auto w-full max-w-[40rem] px-6 pt-16 pb-8">
+<main class="pt-16 pb-8">
+<div class="mx-auto w-full max-w-[40rem] px-6">
 	<header class="mb-10 flex items-start justify-between gap-6">
 		<div>
-			<h1 class="text-2xl font-normal">Liam Melkersson</h1>
-			<p class="mt-3 font-inter text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">yo!</p>
-			<p class="mt-3 font-inter text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
+			<h1 class="font-medium">Liam Melkersson</h1>
+			<p class="mt-5 max-w-[24rem] leading-relaxed text-neutral-500 dark:text-neutral-400">yo!</p>
+			<p class="mt-5 max-w-[24rem] leading-relaxed text-neutral-500 dark:text-neutral-400">
 				this website is just for myself to compile a lot of things i enjoy and also some
 				work/portfolio stuff. im working as a <DesignerWord />, doing websites,
 				apps, brands and other digital design stuff.
 			</p>
-			<p class="mt-3 font-inter text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
+			<p class="mt-5 max-w-[24rem] leading-relaxed text-neutral-500 dark:text-neutral-400">
 				outside of all of that i like <HobbyWord hobby="climbing" />, <HobbyWord hobby="running" /> and going to <HobbyWord hobby="concerts" />. oh and also the
 				football team i support is west ham<WestHamResult />
 			</p>
@@ -105,13 +105,22 @@
 			<ThemeIconToggle />
 		</div>
 	</header>
+</div>
 
+	<WorkRow />
+
+	<div class="mx-auto w-full max-w-[40rem] px-6">
+	<ContactBlock />
+
+	<div class="mt-16">
 	<RecentMovies />
 	<RecentBooks />
 	<AlbumsOfTheYear />
 	<TravelMemories />
 	<Timeline />
 	<OnePageLinks />
+	</div>
+	</div>
 </main>
 
 <div class="mx-auto w-full max-w-[40rem]">

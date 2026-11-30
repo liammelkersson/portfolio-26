@@ -10,7 +10,7 @@
 	<summary
 		class="flex cursor-pointer list-none items-center justify-between gap-4 select-none [&::-webkit-details-marker]:hidden"
 	>
-		<h2 class="text-sm font-normal tracking-[0.08em]">Timeline</h2>
+		<h2>Timeline</h2>
 		<span
 			class="text-sm opacity-40 transition-transform duration-200 group-open:rotate-45"
 			aria-hidden="true">+</span

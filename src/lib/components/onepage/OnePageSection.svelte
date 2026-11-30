@@ -11,10 +11,10 @@
 
 <section class="py-8">
 	<header class="mb-5 flex items-center justify-between gap-4">
-		<h2 class="text-sm font-normal tracking-[0.08em]">
+		<h2>
 			{title}
 			{#if updatedOn}
-				<span class="ml-2 text-[11px] tracking-normal opacity-40">
+				<span class="ml-2 text-neutral-500 dark:text-neutral-400">
 					last updated <time datetime={updatedOn} class="tabular-nums">{updatedOn}</time>
 				</span>
 			{/if}
