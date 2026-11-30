@@ -1,10 +1,19 @@
 <script lang="ts">
-	import ThemeIconToggle from '$lib/components/onepage/ThemeIconToggle.svelte';
+	import PillNav from '$lib/components/onepage/PillNav.svelte';
+	import AboutDialog from '$lib/components/onepage/AboutDialog.svelte';
 
 	let { data } = $props();
 	let item = $derived(data.item);
 	let next = $derived(data.next);
 	let url = $derived(`https://liammelkersson.xyz/work/${item.slug}`);
+
+	let aboutDialog: AboutDialog;
+	let aboutOpen = $state(false);
+
+	function openAbout() {
+		aboutOpen = true;
+		aboutDialog.open();
+	}
 </script>
 
 <svelte:head>
@@ -19,29 +28,28 @@
 	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
-<main class="pt-16 pb-8">
-	<div class="mx-auto w-full max-w-[40rem] px-6">
-		<nav class="flex items-center justify-between gap-6">
-			<a
-				href="/"
-				class="text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
-				>← Liam Melkersson</a
-			>
-			<ThemeIconToggle />
-		</nav>
+<PillNav {aboutOpen} onAbout={openAbout} />
 
-		<header class="mt-16">
+<main class="pt-44 pb-16">
+	<div class="mx-auto w-full max-w-[25.5rem] px-6">
+		<a
+			href="/"
+			class="text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
+			>← Work</a
+		>
+
+		<header class="mt-10">
 			<h1>{item.title}</h1>
 			<p class="text-neutral-500 dark:text-neutral-400">{item.meta}</p>
 		</header>
 
-		<div class="mt-8 max-w-[28rem] space-y-5 leading-relaxed text-neutral-500 dark:text-neutral-400">
+		<div class="mt-5 space-y-5 text-neutral-500 dark:text-neutral-400">
 			{#each item.body as paragraph, i (i)}
 				<p>{paragraph}</p>
 			{/each}
 		</div>
 
-		<dl class="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-3">
+		<dl class="mt-10 grid grid-cols-2 gap-6">
 			<div>
 				<dt>Role</dt>
 				<dd class="text-neutral-500 dark:text-neutral-400">{item.role}</dd>
@@ -63,7 +71,7 @@
 		</dl>
 	</div>
 
-	<div class="mx-auto mt-16 grid w-full max-w-[56rem] gap-5 px-6 sm:grid-cols-2">
+	<div class="mx-auto mt-24 grid w-full max-w-[28.5rem] gap-4 px-6">
 		{#each item.tiles as tile, i (tile.src)}
 			<img
 				src={tile.src}
@@ -76,7 +84,7 @@
 		{/each}
 	</div>
 
-	<div class="mx-auto mt-16 w-full max-w-[40rem] px-6">
+	<div class="mx-auto mt-24 w-full max-w-[25.5rem] px-6">
 		<p class="text-neutral-500 dark:text-neutral-400">Next project</p>
 		<a href="/work/{next.slug}" class="group inline-block">
 			{next.title}
@@ -84,3 +92,5 @@
 		</a>
 	</div>
 </main>
+
+<AboutDialog bind:this={aboutDialog} onclose={() => (aboutOpen = false)} />

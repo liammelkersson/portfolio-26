@@ -14,7 +14,7 @@
 		<h2>
 			{title}
 			{#if updatedOn}
-				<span class="ml-2 text-neutral-500 dark:text-neutral-400">
+				<span class="block text-neutral-500 dark:text-neutral-400">
 					last updated <time datetime={updatedOn} class="tabular-nums">{updatedOn}</time>
 				</span>
 			{/if}

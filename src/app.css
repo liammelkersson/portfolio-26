@@ -45,6 +45,7 @@
 	--font-indie-flower: 'Indie Flower', cursive;
 	--font-inter: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 	--font-sans: 'Inter', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+	--color-neutral-500: #a9a9a9;
 	--font-display: 'Neue Haas Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 
@@ -70,6 +71,7 @@
 body {
 	overflow-x: hidden;
 	font-size: 15px;
+	line-height: 22px;
 	font-weight: 500;
 	background: #fff;
 	transition: background-color 0.3s ease;

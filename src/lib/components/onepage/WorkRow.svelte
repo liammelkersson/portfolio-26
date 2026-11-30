@@ -2,10 +2,10 @@
 	import { work } from '$lib/data/work';
 </script>
 
-<section aria-label="Work" class="py-16">
+<section aria-label="Work" class="pb-16">
 	<ul
-		class="flex snap-x snap-mandatory gap-5 overflow-x-auto pr-6 pb-2 pl-[max(1.5rem,calc((100vw-40rem)/2+1.5rem))] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-		style="scroll-padding-left: max(1.5rem, calc((100vw - 40rem) / 2 + 1.5rem));"
+		class="flex snap-x snap-mandatory gap-5 overflow-x-auto pr-6 pb-2 pl-[max(1.5rem,calc((100vw-22.5rem)/2))] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+		style="scroll-padding-left: max(1.5rem, calc((100vw - 22.5rem) / 2));"
 	>
 		{#each work as item (item.slug)}
 			<li class="w-[78vw] max-w-[420px] shrink-0 snap-start sm:w-[420px]">

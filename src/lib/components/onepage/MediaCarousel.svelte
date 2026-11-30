@@ -36,7 +36,7 @@
 	bind:this={scroller}
 	onscroll={syncScrollState}
 	aria-label={label}
-	class="flex snap-x snap-mandatory gap-4 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>li]:w-[calc((100%-2rem)/3)] [&>li]:shrink-0 [&>li]:snap-start sm:[&>li]:w-[calc((100%-4rem)/5)]"
+	class="flex snap-x snap-mandatory gap-4 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>li]:w-[calc((100%-2rem)/3)] [&>li]:shrink-0 [&>li]:snap-start"
 >
 	{@render children()}
 </ul>
@@ -49,7 +49,7 @@
 				aria-label={ariaLabel}
 				disabled={!enabled}
 				{onclick}
-				class="flex h-8 w-8 cursor-pointer items-center justify-center border border-black/15 transition-opacity hover:opacity-70 disabled:cursor-default disabled:opacity-30 dark:border-white/20"
+				class="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-[#f5f5f5] transition-opacity hover:opacity-70 disabled:cursor-default disabled:opacity-30 dark:bg-neutral-800"
 			>
 				<svg
 					viewBox="0 0 24 24"

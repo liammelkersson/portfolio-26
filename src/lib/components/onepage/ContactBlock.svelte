@@ -38,8 +38,8 @@
 
 <svelte:window onkeydown={onKeydown} />
 
-<section aria-label="Contact" class="grid grid-cols-2 gap-x-6 gap-y-10 py-16 sm:grid-cols-4">
-	<div class="col-span-2 sm:col-span-1">
+<section aria-label="Contact" class="grid grid-cols-2 gap-x-6 gap-y-16 py-24">
+	<div>
 		<h2>Contact</h2>
 		<button
 			type="button"
@@ -55,7 +55,7 @@
 			> to copy
 		</p>
 	</div>
-	<div class="col-span-2 sm:col-span-1">
+	<div>
 		<h2>Location</h2>
 		<p class="text-neutral-500 dark:text-neutral-400">Jönköping</p>
 	</div>
