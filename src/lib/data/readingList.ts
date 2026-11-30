@@ -11,14 +11,14 @@ export interface ReadingList {
 }
 
 /** ISO date, YYYY-MM-DD — bump when the list changes */
-export const READING_LIST_UPDATED_ON = '2026-10-25';
+export const READING_LIST_UPDATED_ON = '2026-11-30';
 
 export const readingList: ReadingList = {
 	current: [
 		{
-			title: 'East of Eden',
-			author: 'John Steinbeck',
-			coverUrl: '/books/east-of-eden-200.webp'
+			title: 'The Bell Jar',
+			author: 'Sylvia Plath',
+			coverUrl: '/books/the-bell-jar-200.webp'
 		},
 		{
 			title: 'The Count of Monte Cristo',
@@ -27,6 +27,11 @@ export const readingList: ReadingList = {
 		}
 	],
 	finished: [
+		{
+			title: 'East of Eden',
+			author: 'John Steinbeck',
+			coverUrl: '/books/east-of-eden-200.webp'
+		},
 		{
 			title: 'Stoner',
 			author: 'John Williams',

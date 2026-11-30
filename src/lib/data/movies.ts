@@ -11,12 +11,68 @@ export interface Movie {
 export const IMDB_RATINGS_URL = 'https://www.imdb.com/user/p.m5offwgsw6skfk2i24rwgspupi/ratings/';
 
 /** ISO date, YYYY-MM-DD — bump when the list changes */
-export const MOVIES_UPDATED_ON = '2026-10-25';
+export const MOVIES_UPDATED_ON = '2026-11-30';
 
 const RECENT_MOVIE_COUNT = 10;
 
 /** Newest rating first */
 export const movies: Movie[] = [
+	{
+		title: 'Saving Private Ryan',
+		year: 1998,
+		rating: 6,
+		imdbId: 'tt0120815',
+		posterUrl: '/movies/tt0120815.webp'
+	},
+	{
+		title: 'In His Own Words: XXXTENTACION',
+		year: 2022,
+		rating: 7,
+		imdbId: 'tt23565800',
+		posterUrl: '/movies/tt23565800.webp'
+	},
+	{
+		title: 'Into the Wild',
+		year: 2007,
+		rating: 7,
+		imdbId: 'tt0758758',
+		posterUrl: '/movies/tt0758758.webp'
+	},
+	{
+		title: 'Her',
+		year: 2013,
+		rating: 8,
+		imdbId: 'tt1798709',
+		posterUrl: '/movies/tt1798709.webp'
+	},
+	{
+		title: 'The Hateful Eight',
+		year: 2015,
+		rating: 6,
+		imdbId: 'tt3460252',
+		posterUrl: '/movies/tt3460252.webp'
+	},
+	{
+		title: 'Manchester by the Sea',
+		year: 2016,
+		rating: 8,
+		imdbId: 'tt4034228',
+		posterUrl: '/movies/tt4034228.webp'
+	},
+	{
+		title: 'Eternal Sunshine of the Spotless Mind',
+		year: 2004,
+		rating: 8,
+		imdbId: 'tt0338013',
+		posterUrl: '/movies/tt0338013.webp'
+	},
+	{
+		title: 'Memento',
+		year: 2000,
+		rating: 8,
+		imdbId: 'tt0209144',
+		posterUrl: '/movies/tt0209144.webp'
+	},
 	{
 		title: 'The Brutalist',
 		year: 2024,
@@ -51,6 +107,13 @@ export const movies: Movie[] = [
 		rating: 3,
 		imdbId: 'tt6933238',
 		posterUrl: '/movies/tt6933238.webp'
+	},
+	{
+		title: 'The Departed',
+		year: 2006,
+		rating: 7,
+		imdbId: 'tt0407887',
+		posterUrl: '/movies/tt0407887.webp'
 	},
 	{
 		title: 'Prisoners',
