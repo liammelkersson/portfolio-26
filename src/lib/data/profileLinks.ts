@@ -71,3 +71,20 @@ export const profileLinks: ProfileLink[] = [
 		icon: '/icons/setlist.png'
 	}
 ];
+
+const byLabel = (labels: string[]) =>
+	labels.map((label) => profileLinks.find((link) => link.label === label)!);
+
+/** Design profiles, shown under "Media" in the contact block. */
+export const mediaLinks = byLabel(['LinkedIn', 'Dribbble', 'Instagram', 'Pinterest']);
+
+/** Personal profiles, shown under "Elsewhere" in the contact block. */
+export const elsewhereLinks = byLabel([
+	'Spotify',
+	'Margins',
+	'IMDb',
+	'MyAnimeList',
+	'Discogs',
+	'Strava',
+	'Setlist.fm'
+]);

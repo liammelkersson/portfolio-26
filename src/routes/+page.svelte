@@ -6,7 +6,6 @@
 	import AlbumsOfTheYear from '$lib/components/onepage/AlbumsOfTheYear.svelte';
 	import Timeline from '$lib/components/onepage/Timeline.svelte';
 	import TravelMemories from '$lib/components/onepage/TravelMemories.svelte';
-	import OnePageLinks from '$lib/components/onepage/OnePageLinks.svelte';
 	import ImpactDialog from '$lib/components/onepage/ImpactDialog.svelte';
 	import DesignerWord from '$lib/components/onepage/DesignerWord.svelte';
 	import WorkRow from '$lib/components/onepage/WorkRow.svelte';
@@ -32,7 +31,8 @@
 		sameAs: [
 			'https://www.linkedin.com/in/liammelkersson',
 			'https://dribbble.com/liammelkersson',
-			'https://www.instagram.com/liammelkersson'
+			'https://www.instagram.com/liammelkersson',
+			'https://www.pinterest.com/liammelkersson'
 		]
 	};
 </script>
@@ -66,11 +66,13 @@
 	<header class="mb-10 flex items-start justify-between gap-6">
 		<div>
 			<h1 class="font-medium">Liam Melkersson</h1>
-			<p class="mt-5 max-w-[24rem] leading-relaxed text-neutral-500 dark:text-neutral-400">yo!</p>
 			<p class="mt-5 max-w-[24rem] leading-relaxed text-neutral-500 dark:text-neutral-400">
-				this website is just for myself to compile a lot of things i enjoy and also some
-				work/portfolio stuff. im working as a <DesignerWord />, doing websites,
-				apps, brands and other digital design stuff.
+				yo! i'm a <DesignerWord /> at awaio in jönköping, doing websites, apps, brands and
+				other digital design stuff. lately i build a lot of my own apps too.
+			</p>
+			<p class="mt-5 max-w-[24rem] leading-relaxed text-neutral-500 dark:text-neutral-400">
+				here's some recent work. further down is the stuff i'm into: movies, books, music and
+				trips.
 			</p>
 			<p class="mt-5 max-w-[24rem] leading-relaxed text-neutral-500 dark:text-neutral-400">
 				outside of all of that i like <HobbyWord hobby="climbing" />, <HobbyWord hobby="running" /> and going to <HobbyWord hobby="concerts" />. oh and also the
@@ -118,7 +120,6 @@
 	<AlbumsOfTheYear />
 	<TravelMemories />
 	<Timeline />
-	<OnePageLinks />
 	</div>
 	</div>
 </main>

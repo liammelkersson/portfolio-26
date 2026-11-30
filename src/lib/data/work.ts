@@ -1,44 +1,114 @@
+export interface WorkTile {
+	src: string;
+	alt: string;
+}
+
 export interface WorkItem {
+	slug: string;
 	title: string;
 	/** Year range or category, shown in grey under the title. */
 	meta: string;
-	href?: string;
-	cover: string;
-	coverAlt: string;
+	/** One line for the card and the page intro. */
+	summary: string;
+	/** Longer text on the project page, one string per paragraph. */
+	body: string[];
+	role: string;
+	link?: { label: string; href: string };
+	/** First tile is the cover on the home page. */
+	tiles: WorkTile[];
 }
+
+const tiles = (slug: string, alts: string[]): WorkTile[] =>
+	alts.map((alt, i) => ({ src: `/work/${slug}/${String(i + 1).padStart(2, '0')}.webp`, alt }));
 
 export const work: WorkItem[] = [
 	{
+		slug: 'awaio',
 		title: 'Awaio',
 		meta: '2024–now',
-		href: 'https://awaio.com',
-		cover: '/work/awaio.webp',
-		coverAlt: 'Awaio website hero: your office, colleagues and workday in one workplace app'
+		summary: 'Workplace app for booking rooms, desks, lockers and parking.',
+		body: [
+			'Awaio brings the office, your colleagues and the workday into one app. People book rooms, desks, lockers and parking from their phone, Outlook or the web, and admins run it all from a manager portal.',
+			'I own the website, awaio.com, from structure and design to the roadmap. I also design the admin portal with the dev team and work on marketing, from SEO to campaigns.'
+		],
+		role: 'Website, product design, marketing',
+		link: { label: 'awaio.com', href: 'https://awaio.com' },
+		tiles: tiles('awaio', [
+			'Awaio mobile app on two phones: today view and an office map',
+			'awaio.com hero in a browser window',
+			'A meeting booked in Outlook showing up in the Awaio app',
+			'Room booking card above a meeting room',
+			'Awaio manager portal on a laptop with occupancy stats'
+		])
 	},
 	{
+		slug: 'stammy',
 		title: 'Stammy',
 		meta: '2024',
-		href: 'https://stammy.se',
-		cover: '/work/stammy.webp',
-		coverAlt: 'Stammy website on a laptop with the Stammy app on a phone'
+		summary: 'Loyalty app for local businesses, website and brand.',
+		body: [
+			'Stammy is a loyalty app: regulars collect points at the places they already go to, and businesses get a simple way to reward them.',
+			'I designed and built the website and the visual identity around the app.'
+		],
+		role: 'Website, brand',
+		link: { label: 'stammy.se', href: 'https://stammy.se' },
+		tiles: tiles('stammy', [
+			'Stammy logo above the Stammy website on a laptop',
+			'stammy.se hero in a browser window',
+			'Stammy app icon next to the app on a phone'
+		])
 	},
 	{
+		slug: 'postmark',
 		title: 'Postmark',
 		meta: 'Mac app, 2026',
-		href: 'https://github.com/liammelkersson/postmark-releases/releases/latest',
-		cover: '/work/postmark.webp',
-		coverAlt: 'Postmark, a native Mac mail app, showing a unified inbox'
+		summary: 'Native Mac mail app with one private inbox for all accounts.',
+		body: [
+			'Postmark is a mail app for the Mac. It puts all your accounts in one inbox and keeps your mail on your own machine.',
+			'A side project I designed and built myself, from the app icon to the onboarding.'
+		],
+		role: 'Design and development',
+		link: {
+			label: 'Download',
+			href: 'https://github.com/liammelkersson/postmark-releases/releases/latest'
+		},
+		tiles: tiles('postmark', [
+			'Postmark unified inbox window with the app icon',
+			'Postmark app icon: a red stamp',
+			'Postmark onboarding: all your mail, one private inbox'
+		])
 	},
 	{
+		slug: 'tally',
 		title: 'Tally',
 		meta: 'Web app, 2026',
-		cover: '/work/tally.webp',
-		coverAlt: 'Tally app icon'
+		summary: 'Fast, local issue tracker for my own work and life.',
+		body: [
+			'Tally is the issue tracker I use every day. It runs locally, keeps work and personal stuff apart, and is quick to use from the keyboard and on a phone.',
+			'I designed and built it to replace Linear for my own work. The screenshots use demo data.'
+		],
+		role: 'Design and development',
+		tiles: tiles('tally', [
+			'Tally issue list in a browser window with the app icon',
+			'Tally issue list in dark mode',
+			'A Tally issue with its description, comments and properties',
+			'Tally on two phones: issue list and an issue in dark mode'
+		])
 	},
 	{
+		slug: 'boulder-tracker',
 		title: 'Boulder Tracker',
 		meta: 'iOS & watchOS, 2026',
-		cover: '/work/boulder-tracker.webp',
-		coverAlt: 'Boulder Tracker app icon: a climbing shoe on a green tile'
+		summary: 'Climbing log for iPhone and Apple Watch.',
+		body: [
+			'Boulder Tracker logs bouldering sessions. Track sends and flashes by colour grade, follow your projects, and see your progress in a calendar, stats and a grade pyramid.',
+			'It has an Apple Watch app, and a Live Activity keeps the session timer and quick-log buttons on the lock screen.'
+		],
+		role: 'Design and development',
+		tiles: tiles('boulder-tracker', [
+			'Boulder Tracker Live Activity: session timer with send, flash and attempt buttons',
+			'Boulder Tracker app icon: a climbing shoe on a green tile',
+			'Boulder Tracker session timer in the Dynamic Island'
+		])
 	}
 ];

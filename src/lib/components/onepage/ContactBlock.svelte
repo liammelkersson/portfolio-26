@@ -1,10 +1,11 @@
 <script lang="ts">
+	import { elsewhereLinks, mediaLinks } from '$lib/data/profileLinks';
+
 	const EMAIL = 'liam@awaio.com';
 
-	const media = [
-		{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/liammelkersson' },
-		{ label: 'Dribbble', href: 'https://dribbble.com/liammelkersson' },
-		{ label: 'Instagram', href: 'https://www.instagram.com/liammelkersson' }
+	const linkGroups = [
+		{ title: 'Media', links: mediaLinks },
+		{ title: 'Elsewhere', links: elsewhereLinks }
 	];
 
 	let copied = $state(false);
@@ -37,13 +38,13 @@
 
 <svelte:window onkeydown={onKeydown} />
 
-<section aria-label="Contact" class="space-y-10 py-16">
-	<div>
+<section aria-label="Contact" class="grid grid-cols-2 gap-x-6 gap-y-10 py-16 sm:grid-cols-4">
+	<div class="col-span-2 sm:col-span-1">
 		<h2>Contact</h2>
 		<button
 			type="button"
 			onclick={copyEmail}
-			class="cursor-pointer text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
+			class="cursor-pointer text-left text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
 		>
 			{EMAIL}
 		</button>
@@ -54,26 +55,28 @@
 			> to copy
 		</p>
 	</div>
-	<div>
+	<div class="col-span-2 sm:col-span-1">
 		<h2>Location</h2>
-		<p class="text-neutral-500 dark:text-neutral-400">Sweden</p>
+		<p class="text-neutral-500 dark:text-neutral-400">Jönköping</p>
 	</div>
-	<div>
-		<h2>Media</h2>
-		<ul>
-			{#each media as link (link.label)}
-				<li>
-					<a
-						href={link.href}
-						target="_blank"
-						rel="noopener noreferrer"
-						class="text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
-						>{link.label}</a
-					>
-				</li>
-			{/each}
-		</ul>
-	</div>
+	{#each linkGroups as group (group.title)}
+		<div>
+			<h2>{group.title}</h2>
+			<ul>
+				{#each group.links as link (link.label)}
+					<li>
+						<a
+							href={link.href}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
+							>{link.label}</a
+						>
+					</li>
+				{/each}
+			</ul>
+		</div>
+	{/each}
 </section>
 
 <div
