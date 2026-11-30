@@ -41,11 +41,12 @@ export const work: WorkItem[] = [
 		role: 'Website, product design, marketing',
 		link: { label: 'awaio.com', href: 'https://awaio.com' },
 		tiles: tiles('awaio', [
-			'Awaio app icon next to the mobile app on two phones: today view and an office map',
+			'Awaio mobile app on two phones: today view and an office map',
 			'awaio.com hero in a browser window',
-			'A meeting booked in Outlook showing up in the Awaio app',
-			'Room booking card above a meeting room',
-			'Awaio manager portal on a laptop with occupancy stats'
+			'Awaio brand: logo, Figtree type and the colour palette',
+			'Awaio app icon',
+			'Awaio web app dashboard on a laptop',
+			'Awaio admin portal with bookings on a floor map'
 		])
 	},
 	{
@@ -60,10 +61,10 @@ export const work: WorkItem[] = [
 		],
 		role: 'Design and development',
 		tiles: tiles('tally', [
-			'Tally issue list in a browser window with the app icon',
-			'Tally issue list in dark mode',
-			'A Tally issue with its description, comments and properties',
-			'Tally on two phones: issue list and an issue in dark mode'
+			'Tally home dashboard with repos, health checks and a to-do list',
+			'Tally issue list grouped by status',
+			'A Tally issue with its goal, activity and comments',
+			'Tally categories for issues outside a repo'
 		])
 	},
 	{
@@ -82,7 +83,8 @@ export const work: WorkItem[] = [
 			href: 'https://github.com/liammelkersson/postmark-releases/releases/latest'
 		},
 		tiles: tiles('postmark', [
-			'Postmark unified inbox window with the app icon',
+			'Postmark unified inbox window',
+			'Postmark in the macOS Dock next to Finder, Safari and Messages',
 			'Postmark app icon: a red stamp',
 			'Postmark onboarding: all your mail, one private inbox'
 		])
