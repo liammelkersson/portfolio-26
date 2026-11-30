@@ -1,5 +1,6 @@
 export interface WorkTile {
 	src: string;
+	srcDark: string;
 	alt: string;
 }
 
@@ -19,7 +20,10 @@ export interface WorkItem {
 }
 
 const tiles = (slug: string, alts: string[]): WorkTile[] =>
-	alts.map((alt, i) => ({ src: `/work/${slug}/${String(i + 1).padStart(2, '0')}.webp`, alt }));
+	alts.map((alt, i) => {
+		const n = String(i + 1).padStart(2, '0');
+		return { src: `/work/${slug}/${n}.webp`, srcDark: `/work/${slug}/${n}-dark.webp`, alt };
+	});
 
 export const work: WorkItem[] = [
 	{

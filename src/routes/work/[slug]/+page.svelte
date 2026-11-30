@@ -79,7 +79,15 @@
 				width="1280"
 				height="1402"
 				loading={i === 0 ? 'eager' : 'lazy'}
-				class="block h-auto w-full rounded-[28px] bg-[#f5f5f5] dark:bg-neutral-800"
+				class="block h-auto w-full rounded-[28px] bg-[#f5f5f5] dark:hidden"
+			/>
+			<img
+				src={tile.srcDark}
+				alt={tile.alt}
+				width="1280"
+				height="1402"
+				loading={i === 0 ? 'eager' : 'lazy'}
+				class="hidden h-auto w-full rounded-[28px] bg-neutral-800 dark:block"
 			/>
 		{/each}
 	</div>

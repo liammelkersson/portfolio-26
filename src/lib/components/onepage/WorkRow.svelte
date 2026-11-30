@@ -17,7 +17,15 @@
 							width="1280"
 							height="1402"
 							loading="lazy"
-							class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+							class="dark:hidden h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+						/>
+						<img
+							src={item.tiles[0].srcDark}
+							alt={item.tiles[0].alt}
+							width="1280"
+							height="1402"
+							loading="lazy"
+							class="hidden dark:block h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
 						/>
 					</div>
 					<p class="mt-4">{item.title}</p>
