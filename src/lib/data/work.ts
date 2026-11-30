@@ -53,7 +53,7 @@ export const work: WorkItem[] = [
 		role: 'Website, brand',
 		link: { label: 'stammy.se', href: 'https://stammy.se' },
 		tiles: tiles('stammy', [
-			'Stammy logo above the Stammy website on a laptop',
+			'stammy.se on a laptop',
 			'stammy.se hero in a browser window',
 			'Stammy app icon next to the app on a phone'
 		])
