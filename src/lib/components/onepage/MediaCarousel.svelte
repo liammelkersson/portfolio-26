@@ -16,12 +16,21 @@
 		canScrollForward = visibleRight < scroller.scrollWidth - SCROLL_END_TOLERANCE_PX;
 	}
 
+	const CARDS_PER_STEP = 2;
+
+	function stepWidth() {
+		const [first, second] = scroller.children;
+		if (!first || !second) return scroller.clientWidth;
+		const cardPitch = second.getBoundingClientRect().left - first.getBoundingClientRect().left;
+		return cardPitch * CARDS_PER_STEP;
+	}
+
 	function scrollBack() {
-		scroller.scrollBy({ left: -scroller.clientWidth, behavior: 'smooth' });
+		scroller.scrollBy({ left: -stepWidth(), behavior: 'smooth' });
 	}
 
 	function scrollForward() {
-		scroller.scrollBy({ left: scroller.clientWidth, behavior: 'smooth' });
+		scroller.scrollBy({ left: stepWidth(), behavior: 'smooth' });
 	}
 
 	$effect(() => {
@@ -36,7 +45,8 @@
 	bind:this={scroller}
 	onscroll={syncScrollState}
 	aria-label={label}
-	class="flex snap-x snap-mandatory gap-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>li]:w-[calc((100%-1.25rem)/2)] [&>li]:shrink-0 [&>li]:snap-start"
+	class="relative left-1/2 flex w-screen -translate-x-1/2 snap-x snap-mandatory gap-5 overflow-x-auto pr-6 pl-[max(1.5rem,calc((100vw-22.5rem)/2))] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>li]:w-[min(10.625rem,calc((100vw-4.25rem)/2))] [&>li]:shrink-0 [&>li]:snap-start"
+	style="scroll-padding-left: max(1.5rem, calc((100vw - 22.5rem) / 2));"
 >
 	{@render children()}
 </ul>
