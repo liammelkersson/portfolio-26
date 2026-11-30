@@ -6,11 +6,8 @@
 	import RecentMovies from '$lib/components/onepage/RecentMovies.svelte';
 	import AlbumsOfTheYear from '$lib/components/onepage/AlbumsOfTheYear.svelte';
 	import Timeline from '$lib/components/onepage/Timeline.svelte';
-	import DesignerWord from '$lib/components/onepage/DesignerWord.svelte';
 	import WorkRow from '$lib/components/onepage/WorkRow.svelte';
 	import ContactBlock from '$lib/components/onepage/ContactBlock.svelte';
-	import WestHamResult from '$lib/components/onepage/WestHamResult.svelte';
-	import HobbyWord from '$lib/components/onepage/HobbyWord.svelte';
 
 	let pillNav: PillNav;
 	let aboutDialog: AboutDialog;
@@ -74,15 +71,7 @@
 		<header class="mb-32">
 			<h1>Liam Melkersson</h1>
 			<p class="mt-5 text-neutral-500 dark:text-neutral-400">
-				yo! i'm a <DesignerWord /> at awaio in jönköping, doing websites, apps, brands and
-				other digital design stuff. lately i build a lot of my own apps too.
-			</p>
-			<p class="mt-5 text-neutral-500 dark:text-neutral-400">
-				here's some recent work. further down is the stuff i'm into: movies, books and music.
-			</p>
-			<p class="mt-5 text-neutral-500 dark:text-neutral-400">
-				outside of all of that i like <HobbyWord hobby="climbing" />, <HobbyWord hobby="running" /> and going to <HobbyWord hobby="concerts" />. oh and also the
-				football team i support is west ham<WestHamResult />
+				designer at awaio in jönköping. websites, apps and brands, plus a few apps of my own.
 			</p>
 		</header>
 	</div>
