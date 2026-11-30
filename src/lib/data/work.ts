@@ -43,10 +43,13 @@ export const work: WorkItem[] = [
 		tiles: tiles('awaio', [
 			'Awaio mobile app on two phones: today view and an office map',
 			'awaio.com hero in a browser window',
+			'Awaio admin portal shortcuts: book on behalf, service booking, deliveries and invites',
 			'Awaio brand: logo, Figtree type and the colour palette',
 			'Awaio app icon',
+			'Awaio admin portal list of things that need attention, like devices and no-shows',
 			'Awaio web app dashboard on a laptop',
-			'Awaio admin portal with bookings on a floor map'
+			'Awaio admin portal with bookings on a floor map',
+			'Awaio admin portal occupancy cards for desks, meeting rooms and parking'
 		])
 	},
 	{
@@ -62,8 +65,11 @@ export const work: WorkItem[] = [
 		role: 'Design and development',
 		tiles: tiles('tally', [
 			'Tally home dashboard with repos, health checks and a to-do list',
+			'Tally repo card with a running dev server and health checks',
 			'Tally issue list grouped by status',
+			'Tally home widget with issues in progress',
 			'A Tally issue with its goal, activity and comments',
+			'Tally issue properties: status, priority, labels and category',
 			'Tally categories for issues outside a repo'
 		])
 	},
@@ -84,8 +90,11 @@ export const work: WorkItem[] = [
 		},
 		tiles: tiles('postmark', [
 			'Postmark unified inbox window',
+			'Postmark message list with category tags and attachments',
 			'Postmark in the macOS Dock next to Finder, Safari and Messages',
+			'Postmark sidebar with all accounts, compose and mailboxes',
 			'Postmark app icon: a red stamp',
+			'Postmark tracker blocking: 132 trackers blocked this week',
 			'Postmark onboarding: all your mail, one private inbox'
 		])
 	},
@@ -102,9 +111,12 @@ export const work: WorkItem[] = [
 		role: 'Design and development',
 		tiles: tiles('boulder-tracker', [
 			'Boulder Tracker live session on iPhone next to the Apple Watch app with timer and heart rate',
+			'Boulder Tracker problem card with flash, fall and send counters',
 			'Boulder Tracker on two phones: home with time on the wall and recent activity, and the session calendar',
 			'Boulder Tracker on three Apple Watches: start a session, grade picker and session summary',
+			'Boulder Tracker quick log buttons for each colour grade',
 			'Boulder Tracker profile with session stats and grade progression chart',
+			'Boulder Tracker grade progression chart',
 			'Boulder Tracker Live Activity: session timer with send, flash and attempt buttons',
 			'Boulder Tracker app icon: a climbing shoe on a green tile',
 			'Boulder Tracker session timer in the Dynamic Island'
@@ -124,6 +136,7 @@ export const work: WorkItem[] = [
 		link: { label: 'stammy.se', href: 'https://stammy.se' },
 		tiles: tiles('stammy', [
 			'stammy.se on a laptop',
+			'Stammy app balance card with pay and top-up buttons',
 			'stammy.se hero in a browser window',
 			'Stammy app icon next to the app on a phone'
 		])
