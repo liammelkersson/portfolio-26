@@ -36,7 +36,7 @@
 	bind:this={scroller}
 	onscroll={syncScrollState}
 	aria-label={label}
-	class="flex snap-x snap-mandatory gap-4 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>li]:w-[calc((100%-2rem)/3)] [&>li]:shrink-0 [&>li]:snap-start"
+	class="flex snap-x snap-mandatory gap-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [&>li]:w-[calc((100%-1.25rem)/2)] [&>li]:shrink-0 [&>li]:snap-start"
 >
 	{@render children()}
 </ul>

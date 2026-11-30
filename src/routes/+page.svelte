@@ -6,14 +6,13 @@
 	import RecentMovies from '$lib/components/onepage/RecentMovies.svelte';
 	import AlbumsOfTheYear from '$lib/components/onepage/AlbumsOfTheYear.svelte';
 	import Timeline from '$lib/components/onepage/Timeline.svelte';
-	import ImpactDialog from '$lib/components/onepage/ImpactDialog.svelte';
 	import DesignerWord from '$lib/components/onepage/DesignerWord.svelte';
 	import WorkRow from '$lib/components/onepage/WorkRow.svelte';
 	import ContactBlock from '$lib/components/onepage/ContactBlock.svelte';
 	import WestHamResult from '$lib/components/onepage/WestHamResult.svelte';
 	import HobbyWord from '$lib/components/onepage/HobbyWord.svelte';
 
-	let impactDialog: ImpactDialog;
+	let pillNav: PillNav;
 	let aboutDialog: AboutDialog;
 	let aboutOpen = $state(false);
 
@@ -68,7 +67,7 @@
 	{@html `<script type="application/ld+json">${JSON.stringify(personSchema)}</script>`}
 </svelte:head>
 
-<PillNav {aboutOpen} onAbout={openAbout} />
+<PillNav bind:this={pillNav} {aboutOpen} onAbout={openAbout} />
 
 <main class="pt-44 pb-8">
 	<div class="mx-auto w-full max-w-[25.5rem] px-6">
@@ -103,7 +102,6 @@
 </main>
 
 <div class="mx-auto w-full max-w-[40rem]">
-	<Footer onOpenImpact={() => impactDialog.open()} />
+	<Footer onOpenImpact={() => pillNav.openImpact()} />
 </div>
-<ImpactDialog bind:this={impactDialog} />
 <AboutDialog bind:this={aboutDialog} onclose={() => (aboutOpen = false)} />
