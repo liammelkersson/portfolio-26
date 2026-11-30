@@ -29,7 +29,7 @@ export const work: WorkItem[] = [
 	{
 		slug: 'awaio',
 		title: 'Awaio',
-		meta: '2024–now',
+		meta: 'UX/UI Design, Marketing, Branding, Web',
 		summary: 'Workplace app for booking rooms, desks, lockers and parking.',
 		body: [
 			'Awaio brings the office, your colleagues and the workday into one app. People book rooms, desks, lockers and parking from their phone, Outlook or the web, and admins run it all from a manager portal.',
@@ -65,7 +65,7 @@ export const work: WorkItem[] = [
 	{
 		slug: 'postmark',
 		title: 'Postmark',
-		meta: 'Mac app, 2026',
+		meta: 'macOS app, 2026',
 		summary: 'Native Mac mail app with one private inbox for all accounts.',
 		body: [
 			'Postmark is a mail app for the Mac. It puts all your accounts in one inbox and keeps your mail on your own machine.',
@@ -104,7 +104,7 @@ export const work: WorkItem[] = [
 	{
 		slug: 'stammy',
 		title: 'Stammy',
-		meta: '2024',
+		meta: 'Website, 2024',
 		summary: 'Loyalty app for local businesses, website and brand.',
 		body: [
 			'Stammy is a loyalty app: regulars collect points at the places they already go to, and businesses get a simple way to reward them.',
