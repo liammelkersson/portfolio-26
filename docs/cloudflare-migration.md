@@ -375,7 +375,7 @@ Fix: ESPN's API sends `access-control-allow-origin: *`, so the fetch moved to th
 
 - `static/_headers`: CSP `connect-src` gained `https://site.api.espn.com`, and `img-src` gained `https://a.espncdn.com` (the crest images are now referenced directly instead of inlined as base64 — the server-side `Buffer`-based inlining in `westHamResultSource.ts` was only there to satisfy the old `img-src 'self' data:'` policy).
 - `LATEST_RESULT_PATH`, the `vite dev` middleware in `vite.config.ts`, and `worker/westHamResultRoute.ts` are gone — nothing serves that path anymore, on any host.
-- `src/lib/football/westHamResultSource.ts` and `netlify/functions/west-ham-result.mts` are kept for now (same rollback-safety reason as the rest of `netlify/`), but nothing calls them post-migration.
+- `src/lib/football/` and `netlify/functions/west-ham-result.mts` have since been deleted (nothing called them post-migration, and the Netlify function no longer built without `src/lib/football/`).
 
 ### 1.6 Clean up the Netlify-specific files
 
