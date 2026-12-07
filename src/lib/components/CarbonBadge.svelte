@@ -22,7 +22,7 @@
 <button
 	type="button"
 	onclick={onOpenImpact}
-	class="cursor-pointer text-sm text-neutral-300 underline underline-offset-2 transition-colors hover:text-[#34C759] dark:text-neutral-600"
+	class="cursor-pointer text-sm text-neutral-500 underline underline-offset-2 transition-colors hover:text-[#34C759] dark:text-neutral-400"
 >
 	{#if result}
 		{result.c}g CO₂/view · cleaner than {result.p}% of pages

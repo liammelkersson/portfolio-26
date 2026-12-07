@@ -19,7 +19,7 @@
 	onclick={toggleDarkScheme}
 	aria-label="Dark mode"
 	aria-pressed={isDark}
-	class="cursor-pointer p-1 opacity-60 transition-opacity hover:opacity-100"
+	class="cursor-pointer p-1"
 >
 	<span class="relative block h-4.5 w-4.5">
 		{#snippet schemeIcon(iconClass: string, content: Snippet)}
