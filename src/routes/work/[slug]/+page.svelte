@@ -1,5 +1,5 @@
 <script lang="ts">
-	import PillNav from '$lib/components/onepage/PillNav.svelte';
+	import SiteNav from '$lib/components/onepage/SiteNav.svelte';
 
 	let { data } = $props();
 	let item = $derived(data.item);
@@ -18,9 +18,13 @@
 	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
-<PillNav />
-
-<main class="pt-44 pb-16">
+<main class="pt-16 pb-16">
+	<div
+		class="mx-auto mb-28 flex w-full max-w-[25.5rem] flex-wrap items-center justify-between gap-x-6 gap-y-2 px-6 lg:max-w-5xl"
+	>
+		<a href="/" class="transition-colors hover:text-neutral-500 dark:hover:text-neutral-400">Liam Melkersson</a>
+		<SiteNav />
+	</div>
 	<div
 		class="mx-auto w-full max-w-[25.5rem] px-6 lg:grid lg:max-w-5xl lg:grid-cols-[22rem_1fr] lg:items-start lg:gap-16"
 	>

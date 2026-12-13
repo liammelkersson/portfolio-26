@@ -7,18 +7,10 @@
 	const year = new Date().getFullYear();
 </script>
 
-<footer
-	{@attach reveal()}
-	class="mx-auto flex w-full max-w-3xl flex-wrap items-center justify-between gap-y-3 px-6 pb-12"
->
-	<p class="order-1 text-sm whitespace-nowrap text-neutral-300 dark:text-neutral-600">©{year} Liam Melkersson</p>
-	<div class="order-3 w-full sm:order-2 sm:w-auto">
-		<CarbonBadge {onOpenImpact} />
+<footer {@attach reveal()} class="flex w-full flex-col items-start gap-3 px-6 pb-12">
+	<CarbonBadge {onOpenImpact} />
+	<div class="flex items-center gap-4 text-sm whitespace-nowrap text-neutral-500 dark:text-neutral-400">
+		<p>©{year} Liam Melkersson</p>
+		<p>111 ♡ 222</p>
 	</div>
-	<p
-		class="order-2 text-sm whitespace-nowrap text-neutral-300 sm:order-3 dark:text-neutral-600"
-		style="font-family: 'Times New Roman', Times, serif"
-	>
-		111 <span style="font-family: -apple-system, 'SF Pro Text', 'Helvetica Neue', sans-serif">♡</span> 222
-	</p>
 </footer>

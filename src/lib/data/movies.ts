@@ -18,34 +18,6 @@ const RECENT_MOVIE_COUNT = 10;
 /** Newest rating first */
 export const movies: Movie[] = [
 	{
-		title: 'Your Name.',
-		year: 2016,
-		rating: 7,
-		imdbId: 'tt5311514',
-		posterUrl: '/movies/tt5311514.webp'
-	},
-	{
-		title: 'You Can See Everything',
-		year: 2026,
-		rating: 8,
-		imdbId: 'tt45368240',
-		posterUrl: '/movies/tt45368240.webp'
-	},
-	{
-		title: 'Primetime',
-		year: 2026,
-		rating: 6,
-		imdbId: 'tt34206385',
-		posterUrl: '/movies/tt34206385.webp'
-	},
-	{
-		title: 'Requiem for a Dream',
-		year: 2000,
-		rating: 9,
-		imdbId: 'tt0180093',
-		posterUrl: '/movies/tt0180093.webp'
-	},
-	{
 		title: 'Jean-Michel Basquiat',
 		year: 2026,
 		rating: 7,
@@ -72,6 +44,34 @@ export const movies: Movie[] = [
 		rating: 10,
 		imdbId: 'tt0364569',
 		posterUrl: '/movies/tt0364569.webp'
+	},
+	{
+		title: 'Your Name.',
+		year: 2016,
+		rating: 7,
+		imdbId: 'tt5311514',
+		posterUrl: '/movies/tt5311514.webp'
+	},
+	{
+		title: 'You Can See Everything',
+		year: 2026,
+		rating: 8,
+		imdbId: 'tt45368240',
+		posterUrl: '/movies/tt45368240.webp'
+	},
+	{
+		title: 'Primetime',
+		year: 2026,
+		rating: 6,
+		imdbId: 'tt34206385',
+		posterUrl: '/movies/tt34206385.webp'
+	},
+	{
+		title: 'Requiem for a Dream',
+		year: 2000,
+		rating: 9,
+		imdbId: 'tt0180093',
+		posterUrl: '/movies/tt0180093.webp'
 	},
 	{
 		title: 'Saving Private Ryan',

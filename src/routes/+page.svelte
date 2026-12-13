@@ -1,14 +1,13 @@
 <script lang="ts">
 	import Footer from '$lib/components/Footer.svelte';
-	import PillNav from '$lib/components/onepage/PillNav.svelte';
+	import SiteNav from '$lib/components/onepage/SiteNav.svelte';
 	import RecentBooks from '$lib/components/onepage/RecentBooks.svelte';
 	import RecentMovies from '$lib/components/onepage/RecentMovies.svelte';
 	import AlbumsOfTheYear from '$lib/components/onepage/AlbumsOfTheYear.svelte';
-	import Timeline from '$lib/components/onepage/Timeline.svelte';
 	import WorkRow from '$lib/components/onepage/WorkRow.svelte';
 	import ContactBlock from '$lib/components/onepage/ContactBlock.svelte';
 
-	let pillNav: PillNav;
+	let siteNav: SiteNav;
 	const personSchema = {
 		'@context': 'https://schema.org',
 		'@type': 'Person',
@@ -55,12 +54,13 @@
 	{@html `<script type="application/ld+json">${JSON.stringify(personSchema)}</script>`}
 </svelte:head>
 
-<PillNav bind:this={pillNav} />
-
-<main class="pt-44 pb-8">
+<main class="pt-56 pb-8">
 	<div class="mx-auto w-full max-w-[25.5rem] px-6">
 		<header class="mb-32">
-			<h1>Liam Melkersson</h1>
+			<div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+				<h1>Liam Melkersson</h1>
+				<SiteNav bind:this={siteNav} />
+			</div>
 			<p class="mt-5 text-neutral-500 dark:text-neutral-400">
 				designer at awaio in jönköping. websites, apps and brands, plus a few apps of my own.
 			</p>
@@ -76,11 +76,10 @@
 			<RecentMovies />
 			<RecentBooks />
 			<AlbumsOfTheYear />
-			<Timeline />
 		</div>
 	</div>
 </main>
 
-<div class="mx-auto w-full max-w-[40rem]">
-	<Footer onOpenImpact={() => pillNav.openImpact()} />
+<div class="mx-auto w-full max-w-[25.5rem]">
+	<Footer onOpenImpact={() => siteNav.openImpact()} />
 </div>
