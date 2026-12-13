@@ -54,13 +54,14 @@
 	{@html `<script type="application/ld+json">${JSON.stringify(personSchema)}</script>`}
 </svelte:head>
 
+<div class="sticky top-5 z-40 mx-auto h-0 w-full max-w-[25.5rem] px-6">
+	<SiteNav bind:this={siteNav} />
+</div>
+
 <main class="pt-56 pb-8">
 	<div class="mx-auto w-full max-w-[25.5rem] px-6">
 		<header class="mb-32">
-			<div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
-				<h1>Liam Melkersson</h1>
-				<SiteNav bind:this={siteNav} />
-			</div>
+			<h1>Liam Melkersson</h1>
 			<p class="mt-5 text-neutral-500 dark:text-neutral-400">
 				designer at awaio in jönköping. websites, apps and brands, plus a few apps of my own.
 			</p>
