@@ -11,12 +11,68 @@ export interface Movie {
 export const IMDB_RATINGS_URL = 'https://www.imdb.com/user/p.m5offwgsw6skfk2i24rwgspupi/ratings/';
 
 /** ISO date, YYYY-MM-DD — bump when the list changes */
-export const MOVIES_UPDATED_ON = '2026-11-30';
+export const MOVIES_UPDATED_ON = '2026-12-13';
 
 const RECENT_MOVIE_COUNT = 10;
 
 /** Newest rating first */
 export const movies: Movie[] = [
+	{
+		title: 'Your Name.',
+		year: 2016,
+		rating: 7,
+		imdbId: 'tt5311514',
+		posterUrl: '/movies/tt5311514.webp'
+	},
+	{
+		title: 'You Can See Everything',
+		year: 2026,
+		rating: 8,
+		imdbId: 'tt45368240',
+		posterUrl: '/movies/tt45368240.webp'
+	},
+	{
+		title: 'Primetime',
+		year: 2026,
+		rating: 6,
+		imdbId: 'tt34206385',
+		posterUrl: '/movies/tt34206385.webp'
+	},
+	{
+		title: 'Requiem for a Dream',
+		year: 2000,
+		rating: 9,
+		imdbId: 'tt0180093',
+		posterUrl: '/movies/tt0180093.webp'
+	},
+	{
+		title: 'Jean-Michel Basquiat',
+		year: 2026,
+		rating: 7,
+		imdbId: 'tt36957857',
+		posterUrl: '/movies/tt36957857.webp'
+	},
+	{
+		title: 'Blood Diamond',
+		year: 2006,
+		rating: 8,
+		imdbId: 'tt0450259',
+		posterUrl: '/movies/tt0450259.webp'
+	},
+	{
+		title: "One Flew Over the Cuckoo's Nest",
+		year: 1975,
+		rating: 8,
+		imdbId: 'tt0073486',
+		posterUrl: '/movies/tt0073486.webp'
+	},
+	{
+		title: 'Oldboy',
+		year: 2003,
+		rating: 10,
+		imdbId: 'tt0364569',
+		posterUrl: '/movies/tt0364569.webp'
+	},
 	{
 		title: 'Saving Private Ryan',
 		year: 1998,
