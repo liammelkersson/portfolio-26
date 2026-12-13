@@ -5,9 +5,14 @@ export interface AlbumsOfTheYearPlaylist {
 }
 
 /** ISO date, YYYY-MM-DD — bump when the list changes */
-export const ALBUMS_OF_THE_YEAR_UPDATED_ON = '2026-09-24';
+export const ALBUMS_OF_THE_YEAR_UPDATED_ON = '2026-12-13';
 
 export const albumsOfTheYear: AlbumsOfTheYearPlaylist[] = [
+	{
+		year: 2027,
+		url: 'https://open.spotify.com/playlist/2fuV56fJNUQxmpiChG1G25',
+		coverUrl: '/playlists/albums-of-the-year-2027.webp'
+	},
 	{
 		year: 2026,
 		url: 'https://open.spotify.com/playlist/5gBu1OcSjHbRl4zfZunHVW',
