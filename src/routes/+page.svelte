@@ -1,13 +1,14 @@
 <script lang="ts">
 	import Footer from '$lib/components/Footer.svelte';
-	import SiteNav from '$lib/components/onepage/SiteNav.svelte';
+	import ThemeIconToggle from '$lib/components/onepage/ThemeIconToggle.svelte';
+	import ImpactDialog from '$lib/components/onepage/ImpactDialog.svelte';
 	import RecentBooks from '$lib/components/onepage/RecentBooks.svelte';
 	import RecentMovies from '$lib/components/onepage/RecentMovies.svelte';
 	import AlbumsOfTheYear from '$lib/components/onepage/AlbumsOfTheYear.svelte';
 	import WorkRow from '$lib/components/onepage/WorkRow.svelte';
 	import ContactBlock from '$lib/components/onepage/ContactBlock.svelte';
 
-	let siteNav: SiteNav;
+	let impactDialog: ImpactDialog;
 	const personSchema = {
 		'@context': 'https://schema.org',
 		'@type': 'Person',
@@ -54,14 +55,15 @@
 	{@html `<script type="application/ld+json">${JSON.stringify(personSchema)}</script>`}
 </svelte:head>
 
-<div class="sticky top-5 z-40 mx-auto h-0 w-full max-w-[25.5rem] px-6">
-	<SiteNav bind:this={siteNav} />
-</div>
-
 <main class="pt-56 pb-8">
 	<div class="mx-auto w-full max-w-[25.5rem] px-6">
 		<header class="mb-32">
-			<h1>Liam Melkersson</h1>
+			<div class="flex items-center justify-between gap-6">
+				<h1>Liam Melkersson</h1>
+				<span class="-mr-1 flex text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
+					><ThemeIconToggle /></span
+				>
+			</div>
 			<p class="mt-5 text-neutral-500 dark:text-neutral-400">
 				designer at awaio in jönköping. websites, apps and brands, plus a few apps of my own.
 			</p>
@@ -82,5 +84,7 @@
 </main>
 
 <div class="mx-auto w-full max-w-[25.5rem]">
-	<Footer onOpenImpact={() => siteNav.openImpact()} />
+	<Footer onOpenImpact={() => impactDialog.open()} />
 </div>
+
+<ImpactDialog bind:this={impactDialog} />

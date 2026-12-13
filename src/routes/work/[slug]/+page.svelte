@@ -1,5 +1,5 @@
 <script lang="ts">
-	import SiteNav from '$lib/components/onepage/SiteNav.svelte';
+	import ThemeIconToggle from '$lib/components/onepage/ThemeIconToggle.svelte';
 
 	let { data } = $props();
 	let item = $derived(data.item);
@@ -18,11 +18,13 @@
 	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
-<div class="sticky top-5 z-40 mx-auto h-0 w-full max-w-[25.5rem] px-6 lg:max-w-5xl">
-	<SiteNav label={item.title} />
-</div>
-
-<main class="pt-44 pb-16">
+<main class="pt-16 pb-16">
+	<div class="mx-auto mb-28 flex w-full max-w-[25.5rem] items-center justify-between gap-6 px-6 lg:max-w-5xl">
+		<a href="/" class="transition-colors hover:text-neutral-500 dark:hover:text-neutral-400">Liam Melkersson</a>
+		<span class="-mr-1 flex text-neutral-500 transition-colors hover:text-black dark:text-neutral-400 dark:hover:text-white"
+			><ThemeIconToggle /></span
+		>
+	</div>
 	<div
 		class="mx-auto w-full max-w-[25.5rem] px-6 lg:grid lg:max-w-5xl lg:grid-cols-[22rem_1fr] lg:items-start lg:gap-16"
 	>
