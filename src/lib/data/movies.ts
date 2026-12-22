@@ -11,12 +11,26 @@ export interface Movie {
 export const IMDB_RATINGS_URL = 'https://www.imdb.com/user/p.m5offwgsw6skfk2i24rwgspupi/ratings/';
 
 /** ISO date, YYYY-MM-DD — bump when the list changes */
-export const MOVIES_UPDATED_ON = '2026-12-13';
+export const MOVIES_UPDATED_ON = '2026-12-22';
 
 const RECENT_MOVIE_COUNT = 10;
 
 /** Newest rating first */
 export const movies: Movie[] = [
+	{
+		title: 'The Stranger',
+		year: 2025,
+		rating: 5,
+		imdbId: 'tt36243564',
+		posterUrl: '/movies/tt36243564.webp'
+	},
+	{
+		title: 'Dune: Part Three',
+		year: 2026,
+		rating: 5,
+		imdbId: 'tt31378509',
+		posterUrl: '/movies/tt31378509.webp'
+	},
 	{
 		title: 'Jean-Michel Basquiat',
 		year: 2026,
