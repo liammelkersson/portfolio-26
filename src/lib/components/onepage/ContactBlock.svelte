@@ -1,11 +1,10 @@
 <script lang="ts">
-	import { elsewhereLinks, mediaLinks } from '$lib/data/profileLinks';
-
+	import { personalLinks, workLinks } from '$lib/data/profileLinks';
 	const EMAIL = 'liam@awaio.com';
 
 	const linkGroups = [
-		{ title: 'Media', links: mediaLinks },
-		{ title: 'Elsewhere', links: elsewhereLinks }
+		{ title: 'Work', links: workLinks },
+		{ title: 'Personal', links: personalLinks }
 	];
 
 	let copied = $state(false);
@@ -50,7 +49,7 @@
 		</button>
 		<p class="hidden text-neutral-500 sm:block dark:text-neutral-400">
 			Press <kbd
-				class="rounded-md border border-black/10 bg-[#f5f5f5] px-1.5 font-inter text-[13px] text-black dark:border-white/10 dark:bg-neutral-800 dark:text-white"
+				class="rounded-md border border-black/10 bg-[#f8f8f8] px-1.5 font-inter text-[13px] text-black dark:border-white/10 dark:bg-neutral-800 dark:text-white"
 				>C</kbd
 			> to copy
 		</p>

@@ -26,6 +26,11 @@ export const profileLinks: ProfileLink[] = [
 		icon: '/icons/dribbble.svg'
 	},
 	{
+		label: 'GitHub',
+		href: 'https://github.com/liammelkersson',
+		icon: '/icons/github.svg'
+	},
+	{
 		label: 'Instagram',
 		href: 'https://www.instagram.com/liammelkersson',
 		icon: '/icons/instagram.svg'
@@ -75,11 +80,13 @@ export const profileLinks: ProfileLink[] = [
 const byLabel = (labels: string[]) =>
 	labels.map((label) => profileLinks.find((link) => link.label === label)!);
 
-/** Design profiles, shown under "Media" in the contact block. */
-export const mediaLinks = byLabel(['LinkedIn', 'Dribbble', 'Instagram', 'Pinterest']);
+/** Professional profiles, shown under "Work" in the contact block. */
+export const workLinks = byLabel(['LinkedIn', 'GitHub', 'Dribbble']);
 
-/** Personal profiles, shown under "Elsewhere" in the contact block. */
-export const elsewhereLinks = byLabel([
+/** Personal profiles, shown under "Personal" in the contact block. */
+export const personalLinks = byLabel([
+	'Instagram',
+	'Pinterest',
 	'Spotify',
 	'Margins',
 	'IMDb',
