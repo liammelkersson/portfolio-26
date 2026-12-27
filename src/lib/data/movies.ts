@@ -27,7 +27,7 @@ export const movies: Movie[] = [
 	{
 		title: 'Coherence',
 		year: 2013,
-		rating: 6,
+		rating: 5,
 		imdbId: 'tt2866360',
 		posterUrl: '/movies/tt2866360.webp'
 	},
