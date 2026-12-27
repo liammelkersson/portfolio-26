@@ -11,12 +11,26 @@ export interface Movie {
 export const IMDB_RATINGS_URL = 'https://www.imdb.com/user/p.m5offwgsw6skfk2i24rwgspupi/ratings/';
 
 /** ISO date, YYYY-MM-DD — bump when the list changes */
-export const MOVIES_UPDATED_ON = '2026-12-22';
+export const MOVIES_UPDATED_ON = '2026-12-27';
 
 const RECENT_MOVIE_COUNT = 10;
 
 /** Newest rating first */
 export const movies: Movie[] = [
+	{
+		title: 'A Clockwork Orange',
+		year: 1971,
+		rating: 6,
+		imdbId: 'tt0066921',
+		posterUrl: '/movies/tt0066921.webp'
+	},
+	{
+		title: 'Coherence',
+		year: 2013,
+		rating: 6,
+		imdbId: 'tt2866360',
+		posterUrl: '/movies/tt2866360.webp'
+	},
 	{
 		title: 'The Stranger',
 		year: 2025,

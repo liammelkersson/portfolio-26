@@ -11,10 +11,15 @@ export interface ReadingList {
 }
 
 /** ISO date, YYYY-MM-DD — bump when the list changes */
-export const READING_LIST_UPDATED_ON = '2026-12-13';
+export const READING_LIST_UPDATED_ON = '2026-12-27';
 
 export const readingList: ReadingList = {
 	current: [
+		{
+			title: 'The Iliad',
+			author: 'Homer',
+			coverUrl: '/books/the-iliad-wilson-200.webp'
+		},
 		{
 			title: 'The Count of Monte Cristo',
 			author: 'Alexandre Dumas',
@@ -22,6 +27,11 @@ export const readingList: ReadingList = {
 		}
 	],
 	finished: [
+		{
+			title: 'White Nights',
+			author: 'Fyodor Dostoyevsky',
+			coverUrl: '/books/white-nights-penguin-200.webp'
+		},
 		{
 			title: 'The Bell Jar',
 			author: 'Sylvia Plath',
